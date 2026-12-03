@@ -1,22 +1,11 @@
-# The Worst Excuse for Replying "k" to a Three-Paragraph Message
+# Terms and Conditions
 
-[![Bounty](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
-[![Rank](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/Nghyuu/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707-entry/rank.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
-[![Reward](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/Nghyuu/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707-entry/reward.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
+[![make.fun · u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
+[![rank](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/Nghyuu/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707-entry/rank.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/leaderboard)
+[![reward](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/Nghyuu/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707-entry/reward.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 
-## The excuse
+Entry for [The Worst Excuse for Replying k to a Three-Paragraph Message](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707) — the funniest one-line excuse for answering a three-paragraph message with just "k".
 
-> My thumb slipped while I was typing a heartfelt three-paragraph reply and 'k' escaped before the rest of my feelings could catch up.
+> "I treated your message like a terms-and-conditions page — scrolled straight past the feelings and clicked k."
 
-## How it works
-
-`main.ts` (Node.js, standard library only) writes the one-line excuse above to
-`$MAKEFUN_OUTPUT_DIR/entry.txt`. It throws if `MAKEFUN_OUTPUT_DIR` is unset,
-creates the output directory if needed, and writes the file with no trailing
-newline.
-
-Run it with:
-
-```sh
-MAKEFUN_OUTPUT_DIR=/path/to/output node main.ts
-```
+`main.ts` (Node 22) writes that single line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, with no trailing newline.
